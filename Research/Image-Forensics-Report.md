@@ -67,7 +67,7 @@ Then decoded Base64 content to reveal the final flag.
 
 - FLAG{ALWAYS_Check_Metadata}  
 - FLAG{Strings_leak_information}  
-- FLAG{YOUR_FLAG_3}  
-- FLAG{YOUR_FLAG_4}  
+- FLAG{steghide_protected}  
+- FLAG{appended.zip}  
 
 ---
