@@ -117,6 +117,5 @@ This repository is licensed under the **Creative Commons Attribution-NoDerivativ
 
 **⭐ If you find these writeups helpful, please consider giving a star!**
 
-*Built with 💻, 🔐, and ☕*
 
 </div>
